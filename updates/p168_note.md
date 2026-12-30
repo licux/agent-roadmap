@@ -1,6 +1,6 @@
 # p.168 ADK の SequentialAgent と ParallelAgent について
 
-**種別**: `note` ／ **最終更新**: 2026-12-29
+**種別**: `note` ／ **最終更新**: 2026-12-31
 
 [← 一覧に戻る](README.md)
 

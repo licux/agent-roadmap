@@ -1,6 +1,6 @@
 # p.93 strands-agents-tools の提供終了について
 
-**種別**: `update` ／ **最終更新**: 2026-12-29
+**種別**: `update` ／ **最終更新**: 2026-12-31
 
 [← 一覧に戻る](README.md)
 
@@ -49,7 +49,7 @@ agent = Agent(tools=[divide, current_time])
 agent("現在時刻と3111696/74088の計算結果を教えて")
 ```
 
-　なお、Strands Agents 本体にも組み込みのツール（`strands.vended_tools`）がありますが、従来の `calculator` や `current_time` と同じ機能のツールは含まれていません。公式の移行ガイドでは、`current_time` の代わりに、日時をコンテキストに自動で追加する `ContextInjector` が、`calculator` の代わりに `shell` が案内されています。ただし、`shell` は任意のコマンドを実行できるため、利用する場合は実行環境の隔離などを検討してください。
+　なお、Strands Agents 本体にも組み込みのツール（`strands.vended_tools`）がありますが、従来の `calculator` や `current_time` と同じ機能のツールは含まれていません。公式の移行ガイドでは、`current_time` の代わりに、日時などの情報をコンテキストに追加できる `ContextInjector` が、`calculator` の代わりに `shell` が案内されています。ただし、`shell` は任意のコマンドを実行できるため、利用する場合は実行環境の隔離などを検討してください。
 
 ## 参考
 

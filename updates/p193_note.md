@@ -1,6 +1,6 @@
 # p.193 UCP（Universal Commerce Protocol）について
 
-**種別**: `note` ／ **最終更新**: 2026-12-29
+**種別**: `note` ／ **最終更新**: 2026-12-31
 
 [← 一覧に戻る](README.md)
 
