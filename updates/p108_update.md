@@ -12,7 +12,7 @@
 
 ## 更新内容
 
-　2026年7月9日に **n8n Assistant** が公開され、AI Workflow Builder に代わる機能として位置づけられています。AI Workflow Builder はワークフローの生成までを担う機能でしたが、n8n Assistant は、生成したワークフローを実行して失敗を検知し、修正するところまで行います。なお、AI Workflow Builder の提供終了日は、公式には案内されていません（2026年12月時点）。
+　2026年7月9日に **n8n Assistant** が公開され、AI Workflow Builder に代わる機能として位置づけられています。AI Workflow Builder はワークフローの生成までを担う機能でしたが、n8n Assistant は、生成したワークフローを実行して失敗を検知し、修正するところまで行います。なお、AI Workflow Builder の提供終了日は発表されていません（2026年12月時点）。
 
 　本書の記述からの主な変更点は次の2つです。
 
